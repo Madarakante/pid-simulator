@@ -126,4 +126,4 @@ The most useful thing about this simulator is that it makes the PID terms tangib
 
 ---
 
-*Source files for this project. The files in this repository are the source of truth — open them in the tool listed above to inspect or edit the design.*
+*Source files for this project. The files in this repository are the source of truth. Open them in the tool listed above to inspect or edit the design.*
